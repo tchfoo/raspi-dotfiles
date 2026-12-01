@@ -10,11 +10,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795965599,
-        "narHash": "sha256-3NsqYX9ty0DEdwTUS4plUNC0yrTRD61jhWYqt2B2m8M=",
+        "lastModified": 1796064572,
+        "narHash": "sha256-RX7aaHZDNa81QV50y6sYvbpiNeP55HtZX7n1IknnT64=",
         "owner": "nix-community",
         "repo": "fenix",
-        "rev": "fed19e07073ae5abc0ca2a9f8e23581c7e9b0884",
+        "rev": "749fc5aba1d77d304ef39288b12a3d9a426babfc",
         "type": "github"
       },
       "original": {
@@ -106,11 +106,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795985330,
-        "narHash": "sha256-eOGtyXE4yTN7iSTsk1HO/ihpsnEMcY3Y5/oDU9fDAEI=",
+        "lastModified": 1796138952,
+        "narHash": "sha256-aJFFsZq8hRp86lZsd56i7jOQYYixHj4UykCH6ul3Oh0=",
         "ref": "refs/heads/main",
-        "rev": "5c1397f8efd451c2bd653edb61ae30988bd88ed9",
-        "revCount": 1593,
+        "rev": "8b698a2a6196ff83c7f049aa03f4455f6f324a7b",
+        "revCount": 1594,
         "type": "git",
         "url": "https://git.tchfoo.com/gepbird/dotfiles"
       },
@@ -126,11 +126,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795827905,
-        "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
+        "lastModified": 1796066311,
+        "narHash": "sha256-eJpMNE/0ncEv/deNrr8wxhF4E/LZqHeDFDOkumUoR8c=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
+        "rev": "84b10ba48b25ae0e8a87867684e5f025f550db58",
         "type": "github"
       },
       "original": {
@@ -226,11 +226,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795952626,
-        "narHash": "sha256-OWdmQ/qRxmV4mm77AD/uJapJo11rqtjVoB0IZKKG21U=",
+        "lastModified": 1796022594,
+        "narHash": "sha256-Qe8pt4CGwko+PM9q69RPUXo2SzxUH7IRA0hUMj6rzn4=",
         "owner": "nix-community",
         "repo": "nix-index-database",
-        "rev": "c0407c1190fdae51c48d00ee363f04966700007d",
+        "rev": "dc814325a5da6712f1eaa5f99cfa5f9ce4aa3cb5",
         "type": "github"
       },
       "original": {
@@ -307,7 +307,7 @@
     "nixpkgs-patch-lumo-desktop": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-mXjTOkZYDnYbfXB9s9yuz1pbVHFvlM0xpLKbzicbbT8=",
+        "narHash": "sha256-RxRaMEtxF9+v4w9A+/qen1Q0jZdaABB3a47Urlxg1Ko=",
         "type": "file",
         "url": "https://github.com/NixOS/nixpkgs/pull/589916.diff"
       },
@@ -326,6 +326,18 @@
       "original": {
         "type": "file",
         "url": "https://github.com/NixOS/nixpkgs/pull/474858.diff"
+      }
+    },
+    "nixpkgs-patch-virtualbox-fix-eval": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-X415DUZiXnn35gEnLLDMrci/MJ/h7YrtvMmYokRo9Oc=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/594659.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/594659.diff"
       }
     },
     "nixpkgs-patcher": {
@@ -438,11 +450,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795985611,
-        "narHash": "sha256-5BhA4j4uWvElVCldY276gezzv32UBg44TsE89nVavk8=",
+        "lastModified": 1796138984,
+        "narHash": "sha256-vjjohePOU3fwGusdps7VLn45LkxDywxC7BgDgieMp00=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "d79ab499f29efdb40ffbc10fb771559637634def",
+        "rev": "2d4f571d547bb1487e5de19e5204d1a2319875c2",
         "type": "github"
       },
       "original": {
@@ -589,11 +601,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795977338,
-        "narHash": "sha256-UqnMt9suhWlNLjBPhYN8tBP2Icrcz83HtKeJzCoycI4=",
+        "lastModified": 1796138490,
+        "narHash": "sha256-tBTmEU2HeyXXrokWsuj8lNWbnHA+IYV4mpYBCrl1WcQ=",
         "ref": "refs/heads/master",
-        "rev": "da733f612b405f75901eb6228caa86303380b871",
-        "revCount": 6795,
+        "rev": "489a8f80d03b3e3338a8ec0177fbd44f87b5f196",
+        "revCount": 6829,
         "type": "git",
         "url": "https://tangled.org/tangled.org/core"
       },
@@ -663,6 +675,7 @@
           "null"
         ],
         "nixpkgs-patch-lumo-desktop": "nixpkgs-patch-lumo-desktop",
+        "nixpkgs-patch-virtualbox-fix-eval": "nixpkgs-patch-virtualbox-fix-eval",
         "nixpkgs-patcher": [
           "null"
         ],
@@ -677,11 +690,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795471287,
-        "narHash": "sha256-m3vKRT+Zto7IGSOy4akqGn7FDviB7Yyci04YK2AYsgc=",
+        "lastModified": 1796018235,
+        "narHash": "sha256-aIf0lo90LeHdzaNNgnIxoykOJmkxDftiUU+lS/mJXDA=",
         "ref": "refs/heads/main",
-        "rev": "46d3580a54d15899d50b5be67dff52a027c97e19",
-        "revCount": 1026,
+        "rev": "538b74efe602d0e87314d95e3e140403209700c9",
+        "revCount": 1032,
         "type": "git",
         "url": "https://git.tchfoo.com/ymstnt/dotfiles"
       },
