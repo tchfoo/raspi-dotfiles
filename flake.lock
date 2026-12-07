@@ -307,7 +307,7 @@
     "nixpkgs-patch-lumo-desktop": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-RxRaMEtxF9+v4w9A+/qen1Q0jZdaABB3a47Urlxg1Ko=",
+        "narHash": "sha256-BvSkPMM4da9BGxK6y8HGXYCYmKYUv/cXf6BZwc5o9+A=",
         "type": "file",
         "url": "https://github.com/NixOS/nixpkgs/pull/589916.diff"
       },
@@ -326,18 +326,6 @@
       "original": {
         "type": "file",
         "url": "https://github.com/NixOS/nixpkgs/pull/474858.diff"
-      }
-    },
-    "nixpkgs-patch-virtualbox-fix-eval": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-X415DUZiXnn35gEnLLDMrci/MJ/h7YrtvMmYokRo9Oc=",
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/594659.diff"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/594659.diff"
       }
     },
     "nixpkgs-patcher": {
@@ -675,11 +663,10 @@
           "null"
         ],
         "nixpkgs-patch-lumo-desktop": "nixpkgs-patch-lumo-desktop",
-        "nixpkgs-patch-virtualbox-fix-eval": "nixpkgs-patch-virtualbox-fix-eval",
         "nixpkgs-patcher": [
           "null"
         ],
-        "nixpkgs-stable": [
+        "nixpkgs-unstable": [
           "null"
         ],
         "nur": [
@@ -690,11 +677,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796018235,
-        "narHash": "sha256-aIf0lo90LeHdzaNNgnIxoykOJmkxDftiUU+lS/mJXDA=",
+        "lastModified": 1796408386,
+        "narHash": "sha256-jBPJJpNTge70FZ8YZJnY14Aot7J6WdES1LJH/Dn6uEE=",
         "ref": "refs/heads/main",
-        "rev": "538b74efe602d0e87314d95e3e140403209700c9",
-        "revCount": 1032,
+        "rev": "5b37c19eb08487bd4be39a12be5659645371d07d",
+        "revCount": 1039,
         "type": "git",
         "url": "https://git.tchfoo.com/ymstnt/dotfiles"
       },

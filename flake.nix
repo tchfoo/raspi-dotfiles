@@ -82,7 +82,7 @@
       inputs.home-manager.follows = "null";
       inputs.nixpkgs-master.follows = "null";
       inputs.nixpkgs-develop.follows = "null";
-      inputs.nixpkgs-stable.follows = "null";
+      inputs.nixpkgs-unstable.follows = "null";
       inputs.nur.follows = "null";
       inputs.nixpkgs-patcher.follows = "null";
       inputs.nix-index-database.follows = "nix-index-database";
