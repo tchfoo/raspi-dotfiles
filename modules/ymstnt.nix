@@ -127,4 +127,11 @@
     };
     home.stateVersion = config.system.stateVersion;
   };
+
+  # silence rename warning that only exists on unstable
+  nixpkgs.overlays = [
+    (final: prev: {
+      nvtopPackages.full = prev.nvtop;
+    })
+  ];
 }
