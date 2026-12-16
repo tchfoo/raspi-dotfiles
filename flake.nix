@@ -75,7 +75,6 @@
       inputs.nur.follows = "null";
       inputs.treefmt-nix.follows = "null";
       inputs.nixpkgs-patcher.follows = "null";
-      inputs.nixpkgs-patch-hytale-launcher.follows = "null";
       inputs.nixpkgs-patch-pipewire-auto-restart.follows = "null";
       inputs.nix-index-database.follows = "nix-index-database";
     };
