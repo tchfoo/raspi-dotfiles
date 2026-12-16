@@ -342,10 +342,10 @@
         "url": "https://github.com/NixOS/nixpkgs/pull/474858.diff"
       }
     },
-    "nixpkgs-patch-pocket-id-3-1-0": {
+    "nixpkgs-patch-pocket-id-3-2-0": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-nd6JF7esY8+s0iuD7wWYKrH5dvM74S2NNnkk+fXElqQ=",
+        "narHash": "sha256-PC3tL3I6Z0N6Zz4UsqrB35VXdwIPZP6JkiXZE+Ng4/8=",
         "type": "file",
         "url": "https://github.com/NixOS/nixpkgs/pull/600960.diff"
       },
@@ -551,7 +551,7 @@
         "nixos-raspberrypi": "nixos-raspberrypi",
         "nixpkgs": "nixpkgs_2",
         "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation": "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation",
-        "nixpkgs-patch-pocket-id-3-1-0": "nixpkgs-patch-pocket-id-3-1-0",
+        "nixpkgs-patch-pocket-id-3-2-0": "nixpkgs-patch-pocket-id-3-2-0",
         "nixpkgs-patch-proton-lumo-code-init": "nixpkgs-patch-proton-lumo-code-init_2",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "null": "null",
