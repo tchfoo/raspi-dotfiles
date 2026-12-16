@@ -344,6 +344,18 @@
         "url": "https://github.com/NixOS/nixpkgs/pull/474858.diff"
       }
     },
+    "nixpkgs-patch-proton-lumo-code-init": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-PHXO+C3FU8k9I9mvmthrL3KkpMvW0z7dK2D41bvyEL4=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/600453.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/600453.diff"
+      }
+    },
     "nixpkgs-patcher": {
       "locked": {
         "lastModified": 1793529490,
@@ -517,6 +529,7 @@
         "nixos-raspberrypi": "nixos-raspberrypi",
         "nixpkgs": "nixpkgs_2",
         "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation": "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation",
+        "nixpkgs-patch-proton-lumo-code-init": "nixpkgs-patch-proton-lumo-code-init",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "null": "null",
         "nur": "nur",
