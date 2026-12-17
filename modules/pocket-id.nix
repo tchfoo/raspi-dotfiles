@@ -14,15 +14,21 @@ in
     settings = {
       PORT = 12673;
       APP_URL = "https://auth.tchfoo.com";
+      APP_NAME = "Tchfoo Account";
       TRUST_PROXY = true;
       ALLOW_USER_SIGNUPS = "withToken";
       UI_CONFIG_DISABLED = true;
-      DISABLE_ANIMATIONS = true;
+      HOME_PAGE_URL = "/settings/apps";
       SMTP_ENABLED = true;
       EMAIL_VERIFICATION = "required";
       SMTP_PORT = 587;
       SMTP_TLS = "starttls";
       ENABLED_FEATURES = ''["cimd"]'';
+      APPEARANCE = builtins.toJSON {
+        layout = "sidebar";
+        signInLayout = "card";
+        radius = 0.5;
+      };
     };
     credentials = config.secrets.pocket-id;
   };
