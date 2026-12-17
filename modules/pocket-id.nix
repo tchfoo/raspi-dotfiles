@@ -18,12 +18,11 @@ in
       ALLOW_USER_SIGNUPS = "withToken";
       UI_CONFIG_DISABLED = true;
       DISABLE_ANIMATIONS = true;
-      EMAIL_LOGIN_NOTIFICATION_ENABLED = true;
-      EMAIL_ONE_TIME_ACCESS_AS_ADMIN_ENABLED = true;
-      EMAIL_API_KEY_EXPIRATION_ENABLED = true;
-      EMAIL_VERIFICATION_ENABLED = true;
+      SMTP_ENABLED = true;
+      EMAIL_VERIFICATION = "required";
       SMTP_PORT = 587;
       SMTP_TLS = "starttls";
+      ENABLED_FEATURES = ''["cimd"]'';
     };
     credentials = config.secrets.pocket-id;
   };
