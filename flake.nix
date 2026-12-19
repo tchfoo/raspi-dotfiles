@@ -53,6 +53,10 @@
       url = "https://github.com/NixOS/nixpkgs/pull/600960.diff";
       flake = false;
     };
+    nixpkgs-patch-librechat-0-8-9 = {
+      url = "https://github.com/NixOS/nixpkgs/pull/602706.diff";
+      flake = false;
+    };
     tangled-core = {
       url = "git+https://tangled.org/tangled.org/core";
       inputs.nixpkgs.follows = "nixpkgs";

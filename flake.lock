@@ -318,6 +318,18 @@
         "type": "github"
       }
     },
+    "nixpkgs-patch-librechat-0-8-9": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-nzf3lgwmH33n962DC3U6emicNhiyWxfqjeMWC5yTOkw=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/602706.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/602706.diff"
+      }
+    },
     "nixpkgs-patch-lumo-desktop": {
       "flake": false,
       "locked": {
@@ -566,6 +578,7 @@
         "nixos-hardware": "nixos-hardware",
         "nixos-raspberrypi": "nixos-raspberrypi",
         "nixpkgs": "nixpkgs_2",
+        "nixpkgs-patch-librechat-0-8-9": "nixpkgs-patch-librechat-0-8-9",
         "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation": "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation",
         "nixpkgs-patch-pocket-id-3-2-0": "nixpkgs-patch-pocket-id-3-2-0",
         "nixpkgs-patch-proton-lumo-code-init": "nixpkgs-patch-proton-lumo-code-init_2",
