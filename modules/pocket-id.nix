@@ -23,8 +23,8 @@ in
       EMAIL_VERIFICATION = "required";
       SMTP_PORT = 587;
       SMTP_TLS = "starttls";
-      ENABLED_FEATURES = ''["cimd"]'';
-      APPEARANCE = builtins.toJSON {
+      ENABLED_FEATURES = [ "cimd" ];
+      APPEARANCE = {
         layout = "sidebar";
         signInLayout = "card";
         radius = 0.5;
