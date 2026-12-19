@@ -26,12 +26,14 @@ in
           "https://nix-community.cachix.org"
           "https://gepbird-nur-packages.cachix.org"
           "https://ymstnt-nur-packages.cachix.org"
+          "http://lacerta.local:5000"
         ];
         publicKeys = [
           "cache.gepbird.ovh-1:3+1oLReKrK2xdXCcIgei+fdmP/F0+UYZA1uOMbVzWzE="
           "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
           "gepbird-nur-packages.cachix.org-1:Ip2iveknanFBbJ2DFWk8cDomfRquUJiMWS/2fSeuMis="
           "ymstnt-nur-packages.cachix.org-1:6XI6/GtEZmGUEYQsK5gUBrEMGTSnAN6xq8Vg++DA/lc="
+          "lacerta.local-1:PQZ0YDtKdZ+9ffA2p/MVGKBuH0ZVuWLdWcH5IMJLDRQ=%"
         ];
       };
     };
