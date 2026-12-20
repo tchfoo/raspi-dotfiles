@@ -20,6 +20,7 @@
       }
     ];
     settings = {
+      HostKeyAlgorithms = "ssh-mldsa44-ed25519,ssh-ed25519";
       PasswordAuthentication = false;
       KbdInteractiveAuthentication = false;
       PermitRootLogin = "no";
