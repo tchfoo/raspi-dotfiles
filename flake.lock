@@ -331,6 +331,18 @@
         "url": "https://github.com/NixOS/nixpkgs/pull/604369.diff"
       }
     },
+    "nixpkgs-patch-forgejo-17-0-4": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-x/3cVdXIJM6GH6Ms+mc/Pe/nWU8Q4W3rXPGSYrjk8oI=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/603918.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/603918.diff"
+      }
+    },
     "nixpkgs-patch-librechat-0-8-9": {
       "flake": false,
       "locked": {
@@ -615,6 +627,7 @@
         "nixos-hardware": "nixos-hardware",
         "nixos-raspberrypi": "nixos-raspberrypi",
         "nixpkgs": "nixpkgs_2",
+        "nixpkgs-patch-forgejo-17-0-4": "nixpkgs-patch-forgejo-17-0-4",
         "nixpkgs-patch-librechat-0-8-9": "nixpkgs-patch-librechat-0-8-9",
         "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation": "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation",
         "nixpkgs-patch-pocket-id-3-2-0": "nixpkgs-patch-pocket-id-3-2-0",

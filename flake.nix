@@ -61,6 +61,10 @@
       url = "https://github.com/NixOS/nixpkgs/pull/602706.diff";
       flake = false;
     };
+    nixpkgs-patch-forgejo-17-0-4 = {
+      url = "https://github.com/NixOS/nixpkgs/pull/603918.diff";
+      flake = false;
+    };
     tangled-core = {
       url = "git+https://tangled.org/tangled.org/core";
       inputs.nixpkgs.follows = "nixpkgs";
