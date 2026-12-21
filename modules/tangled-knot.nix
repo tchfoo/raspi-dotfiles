@@ -34,6 +34,7 @@ in
           "did:plc:yeysyzjvnkxvyjinsdroq3md"
         ];
       };
+      homepage.enabled = false;
     };
   };
 
