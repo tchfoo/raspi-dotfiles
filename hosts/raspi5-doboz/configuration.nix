@@ -10,6 +10,7 @@ in
   imports = [
     ./hardware-configuration.nix
     nixos-raspberrypi.lib.inject-overlays
+    nixos-raspberrypi.nixosModules.trusted-nix-caches
     nixos-raspberrypi.nixosModules.raspberry-pi-5.base
     nixos-raspberrypi.nixosModules.raspberry-pi-5.bluetooth
   ]
