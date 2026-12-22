@@ -9,15 +9,12 @@ in
 {
   imports = [
     ./hardware-configuration.nix
+    nixos-raspberrypi.lib.inject-overlays
     nixos-raspberrypi.nixosModules.raspberry-pi-5.base
     nixos-raspberrypi.nixosModules.raspberry-pi-5.bluetooth
   ]
   ++ modules.allModulesExcept [
     "auto-upgrade"
-  ];
-
-  nixpkgs.overlays = [
-    nixos-raspberrypi.overlays.vendor-pkgs
   ];
 
   boot.loader.raspberry-pi.bootloader = "kernel";
