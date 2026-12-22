@@ -8,7 +8,7 @@
       inputs.nixpkgs.follows = "null";
     };
     nixos-raspberrypi = {
-      url = "github:nvmd/nixos-raspberrypi/nixos-unstable";
+      url = "github:nvmd/nixos-raspberrypi/main";
       # a long running build is cached with their nixpkgs, let's keep it for now
       #inputs.nixpkgs.follows = "nixpkgs";
       inputs.argononed.follows = "null";
