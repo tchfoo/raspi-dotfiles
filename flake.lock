@@ -105,11 +105,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797781429,
-        "narHash": "sha256-X63c83SLlY//i8M62iSadyMzCyJq15sQB1nwm5pxaEA=",
+        "lastModified": 1798044279,
+        "narHash": "sha256-VRspwiGOI1WD6NmyYv8oi6y+OaYJZyOSWZCxhU/C8Vs=",
         "ref": "refs/heads/main",
-        "rev": "acb626b119fbebcffec538543c26bb374391613d",
-        "revCount": 1618,
+        "rev": "6bc1ed0bd88b0a5519c9765ba6287c5f1d65feb0",
+        "revCount": 1621,
         "type": "git",
         "url": "https://git.tchfoo.com/gepbird/dotfiles"
       },
