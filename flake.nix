@@ -53,6 +53,10 @@
       url = "https://github.com/NixOS/nixpkgs/pull/600960.diff";
       flake = false;
     };
+    nixpkgs-patch-pocket-id-3-3-0 = {
+      url = "https://github.com/NixOS/nixpkgs/pull/606309.diff";
+      flake = false;
+    };
     nixpkgs-patch-pocket-id-settings-json = {
       url = "https://github.com/NixOS/nixpkgs/pull/604780.diff";
       flake = false;
