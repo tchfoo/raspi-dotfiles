@@ -391,6 +391,18 @@
         "url": "https://github.com/NixOS/nixpkgs/pull/474858.diff"
       }
     },
+    "nixpkgs-patch-pnpm-11-29-1": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-uh+w/kk6ShlCR328RVmWdKdGAKMSf7J+4LsG4t0qtRg=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/604673.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/604673.diff"
+      }
+    },
     "nixpkgs-patch-pocket-id-3-2-0": {
       "flake": false,
       "locked": {
@@ -642,6 +654,7 @@
         "nixpkgs-patch-forgejo-17-0-4": "nixpkgs-patch-forgejo-17-0-4",
         "nixpkgs-patch-librechat-0-8-9": "nixpkgs-patch-librechat-0-8-9",
         "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation": "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation",
+        "nixpkgs-patch-pnpm-11-29-1": "nixpkgs-patch-pnpm-11-29-1",
         "nixpkgs-patch-pocket-id-3-2-0": "nixpkgs-patch-pocket-id-3-2-0",
         "nixpkgs-patch-pocket-id-3-3-0": "nixpkgs-patch-pocket-id-3-3-0",
         "nixpkgs-patch-pocket-id-settings-json": "nixpkgs-patch-pocket-id-settings-json",

@@ -134,4 +134,9 @@
       nvtopPackages.full = prev.nvtop;
     })
   ];
+
+  # TODO: remove when vue-language-server moved away from pnpm_11_27_0
+  nixpkgs.config.permittedInsecurePackages = [
+    "pnpm-11.27.0"
+  ];
 }

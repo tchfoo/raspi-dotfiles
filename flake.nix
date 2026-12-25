@@ -69,6 +69,10 @@
       url = "https://github.com/NixOS/nixpkgs/pull/603918.diff";
       flake = false;
     };
+    nixpkgs-patch-pnpm-11-29-1 = {
+      url = "https://github.com/NixOS/nixpkgs/pull/604673.diff";
+      flake = false;
+    };
     tangled-core = {
       url = "git+https://tangled.org/tangled.org/core";
       inputs.nixpkgs.follows = "nixpkgs";
