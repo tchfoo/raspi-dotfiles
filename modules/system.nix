@@ -27,4 +27,6 @@
   };
 
   documentation.nixos.enable = false;
+
+  security.sudo-rs.enable = true;
 }
