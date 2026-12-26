@@ -114,6 +114,7 @@
       inputs.nixpkgs-patcher.follows = "null";
       inputs.nix-index-database.follows = "nix-index-database";
       inputs.blip.follows = "null";
+      inputs.nixcord.follows = "null";
     };
     treefmt-nix = {
       url = "github:numtide/treefmt-nix";
