@@ -10,11 +10,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797768663,
-        "narHash": "sha256-5nsFIfTtv6JMJFBIEXNWG6CcFXVPQQ2MLP97Z/6BXGA=",
+        "lastModified": 1798288973,
+        "narHash": "sha256-1ho33fVBwXYfoSXGH1KFuC+WZP7ZDdOdvb2LL6IYo8I=",
         "owner": "nix-community",
         "repo": "fenix",
-        "rev": "66700cdbbb2ce4ba0009665bcb008f4525d4aaf2",
+        "rev": "c29c9fd2322467c490bd254fbc8bd44c25051aa3",
         "type": "github"
       },
       "original": {
@@ -82,7 +82,9 @@
         "nixpkgs": [
           "nixpkgs"
         ],
-        "nixpkgs-patch-delta-0-25-0": "nixpkgs-patch-delta-0-25-0",
+        "nixpkgs-patch-bottom-0-16-0": "nixpkgs-patch-bottom-0-16-0",
+        "nixpkgs-patch-fastmod-fix-build": "nixpkgs-patch-fastmod-fix-build",
+        "nixpkgs-patch-gnustep-base-fix-build": "nixpkgs-patch-gnustep-base-fix-build",
         "nixpkgs-patch-pipewire-auto-restart": [
           "null"
         ],
@@ -105,11 +107,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798044279,
-        "narHash": "sha256-VRspwiGOI1WD6NmyYv8oi6y+OaYJZyOSWZCxhU/C8Vs=",
+        "lastModified": 1798296048,
+        "narHash": "sha256-aAMPYExyakH3Ib/Kh8xKV/OxuXJt5JTODjpeKjFUqBQ=",
         "ref": "refs/heads/main",
-        "rev": "6bc1ed0bd88b0a5519c9765ba6287c5f1d65feb0",
-        "revCount": 1621,
+        "rev": "14ab99cff5432dd0e95d993124ea1387d964037e",
+        "revCount": 1631,
         "type": "git",
         "url": "https://git.tchfoo.com/gepbird/dotfiles"
       },
@@ -125,11 +127,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797701612,
-        "narHash": "sha256-vsrt3LMW0FZYh1oYJD2IWq3IHsS3ec9Js1DhaBrWd3U=",
+        "lastModified": 1798249372,
+        "narHash": "sha256-yM6W4sQ/zq3zhPxuGWHf+3YWEmdH2kLDiOzrBLToFt4=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "3c830b3ed879d0919da958ec9f3e30ab54e736bc",
+        "rev": "b6cc56a63aff4bbf35f9b147820d3ff55a4acdce",
         "type": "github"
       },
       "original": {
@@ -189,11 +191,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797638565,
-        "narHash": "sha256-wdMI/NoIWAL1HpnANVq340YNLuHgFk9qZ2KKDzAmNY4=",
+        "lastModified": 1798157124,
+        "narHash": "sha256-lNLlKE3y/xseZ9WueeSBBppyIiW+XGXxyeGi5Da2+WE=",
         "owner": "nix-community",
         "repo": "neovim-nightly-overlay",
-        "rev": "fcd136ab1c40c4730750f6318b07c40407f6c417",
+        "rev": "fa519f714f34c5d32c4ef4099327708e8eceb3ad",
         "type": "github"
       },
       "original": {
@@ -205,11 +207,11 @@
     "neovim-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797615338,
-        "narHash": "sha256-jIMbx5GlXFAkZm6VZxHkPf6cpVbL3x6/THc99NPd2hs=",
+        "lastModified": 1798122338,
+        "narHash": "sha256-69uQ8t+E5Xl2/vd78ZSYvZ1ur4VCMOxzI1TSCuZZZVs=",
         "owner": "neovim",
         "repo": "neovim",
-        "rev": "feaccca8797199199ce4297a538e967578acbe91",
+        "rev": "5db9fe91629e6ea103c2836f4600da2893f9c7d7",
         "type": "github"
       },
       "original": {
@@ -245,11 +247,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797081500,
-        "narHash": "sha256-9IrIkP24q8lL2Qz/8d5hYRzlhDS9XdkPXGpvbwTc368=",
+        "lastModified": 1798301337,
+        "narHash": "sha256-mMkFI51qykggKq8Ad/dP+o3ezpJrFj6h3aGl+RGw6tU=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "30df15cf202a5afb53eb10139ae6b8dc7ab2c920",
+        "rev": "c9ac4ad6463f8ad06d145ba850c41260a1048df6",
         "type": "github"
       },
       "original": {
@@ -319,40 +321,88 @@
         "type": "github"
       }
     },
-    "nixpkgs-patch-delta-0-25-0": {
+    "nixpkgs-patch-bottom-0-16-0": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-oFcA5td+qNQlaFLV9hoCOcA2wTXNZemncvrlWeWB8QM=",
+        "narHash": "sha256-oNPnBBmlHR9/fKRIIYYWSL4+o1NvRg2tDdOv59bVmTc=",
         "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/604369.diff"
+        "url": "https://github.com/NixOS/nixpkgs/pull/607202.diff"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/604369.diff"
+        "url": "https://github.com/NixOS/nixpkgs/pull/607202.diff"
       }
     },
-    "nixpkgs-patch-forgejo-17-0-4": {
+    "nixpkgs-patch-bottom-0-16-0_2": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-x/3cVdXIJM6GH6Ms+mc/Pe/nWU8Q4W3rXPGSYrjk8oI=",
+        "narHash": "sha256-oNPnBBmlHR9/fKRIIYYWSL4+o1NvRg2tDdOv59bVmTc=",
         "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/603918.diff"
+        "url": "https://github.com/NixOS/nixpkgs/pull/607202.diff"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/603918.diff"
+        "url": "https://github.com/NixOS/nixpkgs/pull/607202.diff"
       }
     },
-    "nixpkgs-patch-librechat-0-8-9": {
+    "nixpkgs-patch-cmake-format-fix-build": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-nzf3lgwmH33n962DC3U6emicNhiyWxfqjeMWC5yTOkw=",
+        "narHash": "sha256-IGcS0Y11WQjrrBiAZcf63/2atUFAxRcNWu5qv8PgZ90=",
         "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/602706.diff"
+        "url": "https://github.com/NixOS/nixpkgs/pull/607284.diff"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/602706.diff"
+        "url": "https://github.com/NixOS/nixpkgs/pull/607284.diff"
+      }
+    },
+    "nixpkgs-patch-fastmod-base-fix-build": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-SvulA9YAZupaJC2Q4dQQAzILb4D+Ab+GoY6C+0zz3xc=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/607461.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/607461.diff"
+      }
+    },
+    "nixpkgs-patch-fastmod-fix-build": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-SvulA9YAZupaJC2Q4dQQAzILb4D+Ab+GoY6C+0zz3xc=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/607461.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/607461.diff"
+      }
+    },
+    "nixpkgs-patch-gnustep-base-fix-build": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-CO8CRM7c8clpAel75aUXHOKWjfC7fgDaxOFqCGZ+gKg=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/607236.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/607236.diff"
+      }
+    },
+    "nixpkgs-patch-gnustep-base-fix-build_2": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-CO8CRM7c8clpAel75aUXHOKWjfC7fgDaxOFqCGZ+gKg=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/607236.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/607236.diff"
       }
     },
     "nixpkgs-patch-lumo-code": {
@@ -382,49 +432,13 @@
     "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-qj+V7P5Coy4SkCo1CYyMPH87DffRTLMEnPlYDzzUUNs=",
+        "narHash": "sha256-FJYx6DqyRRUAeBb5AyO5RfFD9X4eTmS3F0EE7bwyZTQ=",
         "type": "file",
         "url": "https://github.com/NixOS/nixpkgs/pull/474858.diff"
       },
       "original": {
         "type": "file",
         "url": "https://github.com/NixOS/nixpkgs/pull/474858.diff"
-      }
-    },
-    "nixpkgs-patch-pnpm-11-29-1": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-uh+w/kk6ShlCR328RVmWdKdGAKMSf7J+4LsG4t0qtRg=",
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/604673.diff"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/604673.diff"
-      }
-    },
-    "nixpkgs-patch-pocket-id-3-2-0": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-6lD+M3Qrh1y4dWR6eUCa4GIXIQnAcyr6Oj6FNFwF5/M=",
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/600960.diff"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/600960.diff"
-      }
-    },
-    "nixpkgs-patch-pocket-id-3-3-0": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-/KPkLee/WXyhc1wjoeuLObbdr4V9UR6uKrPFnD8eVKY=",
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/606309.diff"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://github.com/NixOS/nixpkgs/pull/606309.diff"
       }
     },
     "nixpkgs-patch-pocket-id-settings-json": {
@@ -496,11 +510,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
@@ -529,11 +543,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796767873,
-        "narHash": "sha256-x3cu6AZKei3BG8NfQTQ0jX06tDyxgHGB1hl9WzNx1ug=",
+        "lastModified": 1798047562,
+        "narHash": "sha256-sEwuYSlubCO4eXdYEY+uysM3dIaKHN8bCd1wSF6P1SM=",
         "owner": "nix-community",
         "repo": "nixvim",
-        "rev": "7a670a66c735f4d27b61975625582d535ae85644",
+        "rev": "073d2ee99c5de9550b2b9ee597abf9dd7eadefca",
         "type": "github"
       },
       "original": {
@@ -589,11 +603,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797782578,
-        "narHash": "sha256-NGOP76XDSgrmXILjPDVVFAnudNZEP3cocNYo5Ua5SxQ=",
+        "lastModified": 1798334767,
+        "narHash": "sha256-6XkyvhGxnwgr7ccDjQ+Mym1oYtTKmAJ9A7VAtkyWL8Q=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "016afb5533bd9641e522ccf2f607c07ed1bb091f",
+        "rev": "b6b8aba5859f101544c7cb57c6c63717d9fb214f",
         "type": "github"
       },
       "original": {
@@ -627,11 +641,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797679986,
-        "narHash": "sha256-f75MFUwY6gFTZ6eP5jls3xteLUwfYpWE6iBRDHRZCwg=",
+        "lastModified": 1798194715,
+        "narHash": "sha256-ckvm7rBJ7rH4eWLx6mC4b0F34JNW2+eQbawYAbg16/U=",
         "ref": "refs/heads/main",
-        "rev": "b18bd1fcd7fec75e757551a89bd358f600427d46",
-        "revCount": 248,
+        "rev": "e271b856d2f3664ab5458f8bd05f4d321ee4cf5d",
+        "revCount": 250,
         "type": "git",
         "url": "https://git.tchfoo.com/gepbird/nvim"
       },
@@ -651,12 +665,11 @@
         "nixos-hardware": "nixos-hardware",
         "nixos-raspberrypi": "nixos-raspberrypi",
         "nixpkgs": "nixpkgs_2",
-        "nixpkgs-patch-forgejo-17-0-4": "nixpkgs-patch-forgejo-17-0-4",
-        "nixpkgs-patch-librechat-0-8-9": "nixpkgs-patch-librechat-0-8-9",
+        "nixpkgs-patch-bottom-0-16-0": "nixpkgs-patch-bottom-0-16-0_2",
+        "nixpkgs-patch-cmake-format-fix-build": "nixpkgs-patch-cmake-format-fix-build",
+        "nixpkgs-patch-fastmod-base-fix-build": "nixpkgs-patch-fastmod-base-fix-build",
+        "nixpkgs-patch-gnustep-base-fix-build": "nixpkgs-patch-gnustep-base-fix-build_2",
         "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation": "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation",
-        "nixpkgs-patch-pnpm-11-29-1": "nixpkgs-patch-pnpm-11-29-1",
-        "nixpkgs-patch-pocket-id-3-2-0": "nixpkgs-patch-pocket-id-3-2-0",
-        "nixpkgs-patch-pocket-id-3-3-0": "nixpkgs-patch-pocket-id-3-3-0",
         "nixpkgs-patch-pocket-id-settings-json": "nixpkgs-patch-pocket-id-settings-json",
         "nixpkgs-patch-proton-lumo-code-init": "nixpkgs-patch-proton-lumo-code-init_2",
         "nixpkgs-patcher": "nixpkgs-patcher",
@@ -749,11 +762,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797774122,
-        "narHash": "sha256-Hgne3N8GeJhznZaPCq/PvnHEk28zbQRDAPji0dhn1dg=",
+        "lastModified": 1798317613,
+        "narHash": "sha256-VHAF7xveX8/kqd9eOTtolr42Ru/jCczqoN9eZ7cxSW0=",
         "ref": "refs/heads/master",
-        "rev": "17b46dd33bfb72d24b14f407c1d35f95003be97d",
-        "revCount": 7653,
+        "rev": "9b4eab2ee4ffea230e3b911764f041d103e2134f",
+        "revCount": 7728,
         "type": "git",
         "url": "https://tangled.org/tangled.org/core"
       },

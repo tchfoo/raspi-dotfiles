@@ -49,28 +49,24 @@
       url = "https://github.com/NixOS/nixpkgs/pull/600453.diff";
       flake = false;
     };
-    nixpkgs-patch-pocket-id-3-2-0 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/600960.diff";
-      flake = false;
-    };
-    nixpkgs-patch-pocket-id-3-3-0 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/606309.diff";
-      flake = false;
-    };
     nixpkgs-patch-pocket-id-settings-json = {
       url = "https://github.com/NixOS/nixpkgs/pull/604780.diff";
       flake = false;
     };
-    nixpkgs-patch-librechat-0-8-9 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/602706.diff";
+    nixpkgs-patch-cmake-format-fix-build = {
+      url = "https://github.com/NixOS/nixpkgs/pull/607284.diff";
       flake = false;
     };
-    nixpkgs-patch-forgejo-17-0-4 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/603918.diff";
+    nixpkgs-patch-gnustep-base-fix-build = {
+      url = "https://github.com/NixOS/nixpkgs/pull/607236.diff";
       flake = false;
     };
-    nixpkgs-patch-pnpm-11-29-1 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/604673.diff";
+    nixpkgs-patch-fastmod-base-fix-build = {
+      url = "https://github.com/NixOS/nixpkgs/pull/607461.diff";
+      flake = false;
+    };
+    nixpkgs-patch-bottom-0-16-0 = {
+      url = "https://github.com/NixOS/nixpkgs/pull/607202.diff";
       flake = false;
     };
     tangled-core = {
