@@ -69,6 +69,14 @@
       url = "https://github.com/NixOS/nixpkgs/pull/608237.diff";
       flake = false;
     };
+    nixpkgs-patch-vue-language-server3-4-3 = {
+      url = "https://github.com/NixOS/nixpkgs/pull/599072.diff";
+      flake = false;
+    };
+    nixpkgs-patch-vue-language-server3-4-4 = {
+      url = "https://github.com/NixOS/nixpkgs/pull/607459.diff";
+      flake = false;
+    };
     tangled-core = {
       url = "git+https://tangled.org/tangled.org/core";
       inputs.nixpkgs.follows = "nixpkgs";

@@ -464,6 +464,30 @@
         "url": "https://github.com/NixOS/nixpkgs/pull/600453.diff"
       }
     },
+    "nixpkgs-patch-vue-language-server3-4-3": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-Li6k1U5TTDGYsUIBcNTaPVefP6Iy6JpVZu1/757znkU=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/599072.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/599072.diff"
+      }
+    },
+    "nixpkgs-patch-vue-language-server3-4-4": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-4DBIniNs3Jqw+dKmq2wcOncyTdZ92BYVaWpwiHMlDSg=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/607459.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/607459.diff"
+      }
+    },
     "nixpkgs-patcher": {
       "locked": {
         "lastModified": 1793529490,
@@ -659,6 +683,8 @@
         "nixpkgs-patch-pocket-id-3-4-0": "nixpkgs-patch-pocket-id-3-4-0",
         "nixpkgs-patch-pocket-id-3-5-0": "nixpkgs-patch-pocket-id-3-5-0",
         "nixpkgs-patch-proton-lumo-code-init": "nixpkgs-patch-proton-lumo-code-init_2",
+        "nixpkgs-patch-vue-language-server3-4-3": "nixpkgs-patch-vue-language-server3-4-3",
+        "nixpkgs-patch-vue-language-server3-4-4": "nixpkgs-patch-vue-language-server3-4-4",
         "nixpkgs-patcher": "nixpkgs-patcher",
         "null": "null",
         "nur": "nur",
