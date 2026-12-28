@@ -49,16 +49,8 @@
       url = "https://github.com/NixOS/nixpkgs/pull/600453.diff";
       flake = false;
     };
-    nixpkgs-patch-pocket-id-settings-json = {
-      url = "https://github.com/NixOS/nixpkgs/pull/604780.diff";
-      flake = false;
-    };
     nixpkgs-patch-cmake-format-fix-build = {
-      url = "https://github.com/NixOS/nixpkgs/pull/607284.diff";
-      flake = false;
-    };
-    nixpkgs-patch-gnustep-base-fix-build = {
-      url = "https://github.com/NixOS/nixpkgs/pull/607236.diff";
+      url = "https://github.com/NixOS/nixpkgs/pull/607566.diff";
       flake = false;
     };
     nixpkgs-patch-fastmod-base-fix-build = {
