@@ -73,6 +73,10 @@
       url = "https://github.com/NixOS/nixpkgs/pull/606955.diff";
       flake = false;
     };
+    nixpkgs-patch-pocket-id-3-5-0 = {
+      url = "https://github.com/NixOS/nixpkgs/pull/608237.diff";
+      flake = false;
+    };
     tangled-core = {
       url = "git+https://tangled.org/tangled.org/core";
       inputs.nixpkgs.follows = "nixpkgs";

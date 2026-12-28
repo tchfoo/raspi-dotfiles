@@ -453,6 +453,18 @@
         "url": "https://github.com/NixOS/nixpkgs/pull/606955.diff"
       }
     },
+    "nixpkgs-patch-pocket-id-3-5-0": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-MzwB6ewEhAgKZZ7BMXoLGsfOsaIxVYtg/4pCg24lq58=",
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/608237.diff"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/NixOS/nixpkgs/pull/608237.diff"
+      }
+    },
     "nixpkgs-patch-pocket-id-settings-json": {
       "flake": false,
       "locked": {
@@ -683,6 +695,7 @@
         "nixpkgs-patch-gnustep-base-fix-build": "nixpkgs-patch-gnustep-base-fix-build_2",
         "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation": "nixpkgs-patch-nixos-nginx-add-build-time-syntax-validation",
         "nixpkgs-patch-pocket-id-3-4-0": "nixpkgs-patch-pocket-id-3-4-0",
+        "nixpkgs-patch-pocket-id-3-5-0": "nixpkgs-patch-pocket-id-3-5-0",
         "nixpkgs-patch-pocket-id-settings-json": "nixpkgs-patch-pocket-id-settings-json",
         "nixpkgs-patch-proton-lumo-code-init": "nixpkgs-patch-proton-lumo-code-init_2",
         "nixpkgs-patcher": "nixpkgs-patcher",
