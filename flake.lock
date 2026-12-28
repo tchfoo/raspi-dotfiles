@@ -3,6 +3,7 @@
     "fenix": {
       "inputs": {
         "nixpkgs": [
+          "tangled-core",
           "nixpkgs"
         ],
         "rust-analyzer-src": [
@@ -10,11 +11,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798376076,
-        "narHash": "sha256-L8YUqQKQT4o8sHc/4ZFOBtEqdZxzWbcYExMCAff3PRI=",
+        "lastModified": 1794750246,
+        "narHash": "sha256-7Yd8fQdT8G1p76nY5thZMAO4/hMyhG9iIL42i8OfbLU=",
         "owner": "nix-community",
         "repo": "fenix",
-        "rev": "67c4d7923cd6474b91bfb9a775a0dd65f6f80d74",
+        "rev": "03b9a946cbd2777de45d7ba96c29157e1f7db613",
         "type": "github"
       },
       "original": {
@@ -535,6 +536,22 @@
         "type": "github"
       }
     },
+    "nixpkgs_3": {
+      "locked": {
+        "lastModified": 1797243615,
+        "narHash": "sha256-cYyke1a3amlesLdu33moyhg7741pkxk5mSHfta6kYyo=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "58ac2f0e900fb9d4929b18f4e4c5864aeabeb978",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-26.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixvim": {
       "inputs": {
         "flake-parts": [
@@ -667,7 +684,6 @@
     },
     "root": {
       "inputs": {
-        "fenix": "fenix",
         "flake-parts": "flake-parts",
         "gep-dotfiles": "gep-dotfiles",
         "home-manager": "home-manager",
@@ -734,9 +750,7 @@
     },
     "tangled-core": {
       "inputs": {
-        "fenix": [
-          "fenix"
-        ],
+        "fenix": "fenix",
         "fetch-tangled": "fetch-tangled",
         "flake-compat": [
           "null"
@@ -759,9 +773,7 @@
         "microvm": [
           "null"
         ],
-        "nixpkgs": [
-          "nixpkgs"
-        ],
+        "nixpkgs": "nixpkgs_3",
         "nixpkgs-go": "nixpkgs-go",
         "nixpkgs-pds": [
           "null"
@@ -775,11 +787,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798419012,
-        "narHash": "sha256-HyNAc89LQwgjhVhCnbp9q99QtRFXtU4li21wd2wlzdM=",
+        "lastModified": 1798465889,
+        "narHash": "sha256-TKNez25enK0Ixnb1E2G6vhF63BelsydBFL5Aul+5emU=",
         "ref": "refs/heads/master",
-        "rev": "6176e8b8f340db865d272b681e2f3e8f0c6b3814",
-        "revCount": 7733,
+        "rev": "bc1d2e9d94ba9142e86c03e3504597218ed1c467",
+        "revCount": 7742,
         "type": "git",
         "url": "https://tangled.org/tangled.org/core"
       },
