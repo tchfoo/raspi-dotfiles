@@ -83,13 +83,13 @@
       inputs.microvm.follows = "null";
       inputs.indigo.follows = "null";
       inputs.hydrant-dev.follows = "null";
-      inputs.hydrant.follows = "null";
       inputs.ibm-plex-mono-src.follows = "null";
       inputs.timeless-fonts-src.follows = "null";
-      inputs.gomod2nix.follows = "null";
+      inputs.gomod2nix.inputs.nixpkgs.follows = "null";
+      inputs.gomod2nix.inputs.flake-utils.inputs.systems.follows = "systems";
       inputs.flake-compat.follows = "null";
       inputs.nixpkgs-pds.follows = "null";
-      inputs.sqlite-lib-src.follows = "null";
+      inputs.nixpkgs-pg14.follows = "null";
     };
     gep-dotfiles = {
       url = "git+https://git.tchfoo.com/gepbird/dotfiles";
