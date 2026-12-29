@@ -49,32 +49,8 @@
       url = "https://github.com/NixOS/nixpkgs/pull/600453.diff";
       flake = false;
     };
-    nixpkgs-patch-cmake-format-fix-build = {
-      url = "https://github.com/NixOS/nixpkgs/pull/607566.diff";
-      flake = false;
-    };
     nixpkgs-patch-fastmod-base-fix-build = {
       url = "https://github.com/NixOS/nixpkgs/pull/607461.diff";
-      flake = false;
-    };
-    nixpkgs-patch-bottom-0-16-0 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/607202.diff";
-      flake = false;
-    };
-    nixpkgs-patch-pocket-id-3-4-0 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/606955.diff";
-      flake = false;
-    };
-    nixpkgs-patch-pocket-id-3-5-0 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/608237.diff";
-      flake = false;
-    };
-    nixpkgs-patch-vue-language-server3-4-3 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/599072.diff";
-      flake = false;
-    };
-    nixpkgs-patch-vue-language-server3-4-4 = {
-      url = "https://github.com/NixOS/nixpkgs/pull/607459.diff";
       flake = false;
     };
     tangled-core = {
