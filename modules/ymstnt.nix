@@ -132,6 +132,7 @@
   nixpkgs.overlays = [
     (final: prev: {
       nvtopPackages.full = prev.nvtop;
+      unstable.zellij = prev.zellij;
     })
   ];
 }
