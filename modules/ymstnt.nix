@@ -125,6 +125,7 @@
         };
       };
     };
+    services.ssh-agent.enable = true;
     home.stateVersion = config.system.stateVersion;
   };
 
