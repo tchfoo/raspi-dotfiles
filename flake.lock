@@ -816,11 +816,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798414525,
-        "narHash": "sha256-mkWVBVhd7ghAwTAfp8fsnTvMaq0RvfTleHSTEb9NJxE=",
+        "lastModified": 1798649530,
+        "narHash": "sha256-Z5/Q8EBLtEJfTW5RLZUBsNbFGmttamfs7q1wugF/XtQ=",
         "ref": "refs/heads/main",
-        "rev": "1f788dc3fef39c1a7445cc094e4e072e2af5946f",
-        "revCount": 1075,
+        "rev": "c1f37e376b608ff5e84754501f94c09a11876287",
+        "revCount": 1080,
         "type": "git",
         "url": "https://git.tchfoo.com/ymstnt/dotfiles"
       },
