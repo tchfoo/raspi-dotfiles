@@ -46,6 +46,7 @@ in
         jobs = host.jobs;
         system-types = [ "aarch64-linux" ];
         uri = "ssh-ng://${user}@${host.domain}";
+        ssh-key = "/etc/ssh/ssh_host_mldsa44_ed25519_key";
         supported-features = [
           "big-parallel"
         ];
